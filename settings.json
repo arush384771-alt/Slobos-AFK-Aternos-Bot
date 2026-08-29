@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "ASS Bot",
   "bot-account": {
     "username": "Slobot00",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "arushrujput.aternos.me",
-    "port": 17832,
+    "ip": "ECLIPSE_SL.aternos.me",
+    "port": 23217,
     "version": "",
     "try-creative": false
   },
